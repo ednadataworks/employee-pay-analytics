@@ -1,4 +1,4 @@
-# Employee Pay Analytics 📈
+# Employee Pay Analytics 
 
 The objective of this project is to explore how **professional experience, company seniority, and job level relate to employee hourly pay**.
 
